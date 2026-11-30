@@ -2,33 +2,16 @@
   <a href="https://helix.aero"><img alt="HELIX AERO" src="docs/images/brand/helix-aero-logotype-O.png" width="96"></a>
 </p>
 
+<h1 align="center">AeroTools</h1>
+
 <p align="center">
-  <a href="https://www.facebook.com/groups/1852563252425052"><img alt="Community and support: HELIX Aero Tools Users (Metashape)" src="https://img.shields.io/badge/%F0%9F%92%AC%20Community%20%26%20Support-HELIX%20Aero%20Tools%20Users%20(Metashape)-1877F2?style=for-the-badge&labelColor=0b3d91" width="760"></a>
+  <b>Tools for Agisoft Metashape, made by HELIX AERO. Each one is installed on its own.</b>
 </p>
 
 <p align="center">
-  <b>Community &amp; Support:</b> chat with other users, ask for updates, report bugs and request features here.<br>
-  <sub>Reporting a bug? Please include your Metashape version, your plugin version, the steps to reproduce it, and a screenshot or the log.</sub>
-</p>
-
-<p align="center">
-  <b>Follow us</b>&nbsp;&nbsp;
-  <a href="https://x.com/HELIXAERO"><img alt="X @HELIXAERO" src="https://img.shields.io/badge/X-@HELIXAERO-000000?style=flat-square&logo=x&logoColor=white"></a>
-  <a href="https://www.facebook.com/profile.php?id=61595988377946"><img alt="Facebook HELIX AERO" src="https://img.shields.io/badge/Facebook-HELIX%20AERO-1877F2?style=flat-square&logo=facebook&logoColor=white"></a>
-  <a href="https://www.instagram.com/helix_aero/"><img alt="Instagram @helix_aero" src="https://img.shields.io/badge/Instagram-@helix__aero-E4405F?style=flat-square&logo=instagram&logoColor=white"></a>
-  <a href="https://www.linkedin.com/company/aero-flight-planner-and-fms"><img alt="LinkedIn HELIX AERO" src="https://img.shields.io/badge/LinkedIn-HELIX%20AERO-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.youtube.com/@HELIX-AERO"><img alt="YouTube @HELIX-AERO" src="https://img.shields.io/badge/YouTube-@HELIX--AERO-FF0000?style=flat-square&logo=youtube&logoColor=white"></a>
-  <a href="https://helix.aero"><img alt="helix.aero" src="https://img.shields.io/badge/Web-helix.aero-1eca59?style=flat-square"></a>
-</p>
-
-<p align="center">
-  <img alt="HELIX AERO drone" src="docs/images/brand/helix-aero-banner-drone.jpg" width="800">
-</p>
-
----
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=0VZGlWiIFQA"><img alt="Watch the Aero-GCP demo video (4 min)" src="docs/images/aero-gcp/08-demo-video.png" width="800"></a>
+  <a href="LICENSE"><img alt="License: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue"></a>&nbsp;&nbsp;&nbsp;
+  <img alt="Metashape Pro 2.x" src="https://img.shields.io/badge/Metashape%20Pro-2.x-green">&nbsp;&nbsp;&nbsp;
+  <img alt="Windows" src="https://img.shields.io/badge/platform-Windows-lightgrey">
 </p>
 
 <table align="center" width="800">
@@ -43,57 +26,21 @@
 </p>
 
 <p align="center">
-  <a href="https://helix.aero">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/logo/helix-aero-AERO-blanc-512px.png">
-      <img alt="HELIX AERO" src="assets/logo/helix-aero-AERO-degrade-512px.png" width="260">
-    </picture>
-  </a>
+  <a href="mailto:info@helix.aero?subject=AeroTools%20commercial%20use"><img alt="Commercial use: contact us" src="https://img.shields.io/badge/%E2%9C%89%20Commercial%20use%3F-Contact%20us-f5a623?style=for-the-badge&labelColor=3d2a07" width="380"></a>
 </p>
-
-<h3 align="center">Complex flights made easy</h3>
 
 <p align="center">
-  Flight planning for aerial mapping, with drones and crewed aircraft.<br>
-  <a href="https://helix.aero"><b>Discover HELIX Flight Planner</b></a>&nbsp;&nbsp;&nbsp;&middot;&nbsp;&nbsp;&nbsp;<a href="https://helix.aero"><b>Request a demo</b></a>
+  <a href="#tools">Tools</a> · <a href="#install">Install</a> · <a href="#requirements">Requirements</a> · <a href="#commercial-use">Commercial use</a> · <a href="#community-and-support">Community</a> · <a href="docs/DEVELOPMENT.md">Development</a> · <a href="CONTRIBUTING.md">Contributing</a> · <a href="THIRD_PARTY.md">Third-party notices</a>
 </p>
-
----
-
-## About HELIX AERO
-
-HELIX AERO is flight planning software for aerial mapping, built by surveyors and engineers in Corsica. We started it from our
-own survey work: preparing missions, flying them, and checking the data they produce.
-
-- **HELIX Flight Planner** is a desktop application that turns a polygon into an optimized LiDAR or photogrammetry mission,
-  checked before the flight, for drones and crewed aircraft. It calculates on your computer's graphics card, works offline, and
-  exports missions for DJI aircraft (MAVLink is coming). It is in early access.
-- **HELIX FMS** guides the pilot of a crewed survey aircraft along the planned flight line, on an iPad. It is in beta.
-
-AeroTools, below, is the part of our daily tooling that we share with the Metashape community.
-
-[Discover HELIX Flight Planner →](https://helix.aero)
-
-Contact: François Menassé - info@helix.corsica
-
----
-
-# AeroTools
-
-**Tools for Agisoft Metashape, made by HELIX AERO. Each one is installed on its own.**
-
-<p>
-  <a href="LICENSE"><img alt="License: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue"></a>&nbsp;&nbsp;&nbsp;
-  <img alt="Metashape Pro 2.x" src="https://img.shields.io/badge/Metashape%20Pro-2.x-green">&nbsp;&nbsp;&nbsp;
-  <img alt="Windows" src="https://img.shields.io/badge/platform-Windows-lightgrey">
-</p>
-
-[Tools](#tools) · [Install](#install) · [Requirements](#requirements) · [Development](docs/DEVELOPMENT.md) · [Contributing](CONTRIBUTING.md) · [Third-party notices](THIRD_PARTY.md)
 
 We map with drones and we use Metashape every day. AeroTools is the part of our own tooling that we share. It adds an **Aero**
 menu to Metashape, with one entry per tool.
 
 ![The Aero-GCP panel docked in Metashape](docs/images/aero-gcp/02-panel-overview.png)
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=0VZGlWiIFQA"><img alt="Watch the Aero-GCP demo video (4 min)" src="docs/images/aero-gcp/08-demo-video.png" width="800"></a>
+</p>
 
 ## Tools
 
@@ -146,6 +93,16 @@ into `%LOCALAPPDATA%\Agisoft\Metashape Pro\scripts\`. Nothing else is touched.
   (PyTorch, about 3 GB) and retraining tools (about 3 GB) are optional. Hand marking works without any of them.
   See the [troubleshooting table](docs/tools/aero-gcp.md#troubleshooting) if the detection does not start.
 
+## Commercial use
+
+AeroTools is free for non-commercial use. To use it in a business, you need a commercial license from us, and **we are open to it**:
+tell us what you do and what you need. We are also happy to talk about partnerships or about adapting a tool to your workflow.
+
+**[info@helix.aero](mailto:info@helix.aero?subject=AeroTools%20commercial%20use)**
+
+The AI detection models of Aero-GCP are derived from Ultralytics weights, and the Ultralytics terms apply to them
+(see [Third-party notices](THIRD_PARTY.md)).
+
 ## Status
 
 We use AeroTools on real projects, but only on a few setups so far. Metashape's photo view API is thinly documented, so expect a
@@ -153,6 +110,27 @@ few rough edges. The AI detection is recent: we measured it on our own projects,
 trained on.
 
 If something breaks, open an issue and paste the lines from the Log (Settings window). It makes fixing much faster.
+
+## Community and support
+
+<p align="center">
+  <a href="https://www.facebook.com/groups/1852563252425052"><img alt="Community and support: HELIX Aero Tools Users (Metashape)" src="https://img.shields.io/badge/%F0%9F%92%AC%20Community%20%26%20Support-HELIX%20Aero%20Tools%20Users%20(Metashape)-1877F2?style=for-the-badge&labelColor=0b3d91" width="760"></a>
+</p>
+
+<p align="center">
+  <b>Community &amp; Support:</b> chat with other users, ask for updates, report bugs and request features here.<br>
+  <sub>Reporting a bug? Please include your Metashape version, your plugin version, the steps to reproduce it, and a screenshot or the log.</sub>
+</p>
+
+<p align="center">
+  <b>Follow us</b>&nbsp;&nbsp;
+  <a href="https://x.com/HELIXAERO"><img alt="X @HELIXAERO" src="https://img.shields.io/badge/X-@HELIXAERO-000000?style=flat-square&logo=x&logoColor=white"></a>
+  <a href="https://www.facebook.com/profile.php?id=61595988377946"><img alt="Facebook HELIX AERO" src="https://img.shields.io/badge/Facebook-HELIX%20AERO-1877F2?style=flat-square&logo=facebook&logoColor=white"></a>
+  <a href="https://www.instagram.com/helix_aero/"><img alt="Instagram @helix_aero" src="https://img.shields.io/badge/Instagram-@helix__aero-E4405F?style=flat-square&logo=instagram&logoColor=white"></a>
+  <a href="https://www.linkedin.com/company/aero-flight-planner-and-fms"><img alt="LinkedIn HELIX AERO" src="https://img.shields.io/badge/LinkedIn-HELIX%20AERO-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.youtube.com/@HELIX-AERO"><img alt="YouTube @HELIX-AERO" src="https://img.shields.io/badge/YouTube-@HELIX--AERO-FF0000?style=flat-square&logo=youtube&logoColor=white"></a>
+  <a href="https://helix.aero"><img alt="helix.aero" src="https://img.shields.io/badge/Web-helix.aero-1eca59?style=flat-square"></a>
+</p>
 
 ## Development
 
@@ -168,9 +146,50 @@ Issues, ideas and pull requests are welcome.
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Copyright 2026 HELIX AERO.
 
-The code and the base AI model (`models/checker.pt`, `models/spray.pt`, "Aero V1.0") are open to read, and free to use, modify and share for any non-commercial purpose: personal use, study,
-research, teaching, hobby projects, non-profit organizations. Commercial use needs a separate license from us.
-If you would like to use AeroTools in a business, get in touch: info@helix.corsica
+The code is open to read, and free to use, modify and share for any non-commercial purpose: personal use, study,
+research, teaching, hobby projects, non-profit organizations. [Commercial use](#commercial-use) needs a separate license from us.
+The base AI models (`models/checker.pt`, `models/spray.pt`, "Aero V1.0") are derived from Ultralytics weights: see
+[Third-party notices](THIRD_PARTY.md).
+
+---
+
+<p align="center">
+  <img alt="HELIX AERO drone" src="docs/images/brand/helix-aero-banner-drone.jpg" width="800">
+</p>
+
+<p align="center">
+  <a href="https://helix.aero">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/logo/helix-aero-AERO-blanc-512px.png">
+      <img alt="HELIX AERO" src="assets/logo/helix-aero-AERO-degrade-512px.png" width="260">
+    </picture>
+  </a>
+</p>
+
+<h3 align="center">Complex flights made easy</h3>
+
+<p align="center">
+  Flight planning for aerial mapping, with drones and crewed aircraft.<br>
+  <a href="https://helix.aero"><b>Discover HELIX Flight Planner</b></a>&nbsp;&nbsp;&nbsp;&middot;&nbsp;&nbsp;&nbsp;<a href="https://helix.aero"><b>Request a demo</b></a>
+</p>
+
+## About HELIX AERO
+
+HELIX AERO is flight planning software for aerial mapping, built by surveyors and engineers in Corsica. We started it from our
+own survey work: preparing missions, flying them, and checking the data they produce.
+
+- **HELIX Flight Planner** is a desktop application that turns a polygon into an optimized LiDAR or photogrammetry mission,
+  checked before the flight, for drones and crewed aircraft. It calculates on your computer's graphics card, works offline, and
+  exports missions for DJI aircraft (MAVLink is coming). It is in early access.
+- **HELIX FMS** guides the pilot of a crewed survey aircraft along the planned flight line, on an iPad. It is in beta.
+
+AeroTools, below, is the part of our daily tooling that we share with the Metashape community.
+
+[Discover HELIX Flight Planner →](https://helix.aero)
+
+Contact: François Menassé - info@helix.corsica
+
+---
 
 ---
 
