@@ -35,8 +35,8 @@ def manifest_sizes():
 
 
 def is_channel_tree(manifest):
-    """True for the tree of a release channel (the stable and the dev channels hold three or four packs), False for the private repository."""
-    return len(manifest["packs"]) in (3, 4)
+    """True for the tree of a release channel (the stable and the dev channels hold four or five packs), False for the private repository."""
+    return len(manifest["packs"]) in (4, 5)
 
 
 def close(stated, real, floor):
